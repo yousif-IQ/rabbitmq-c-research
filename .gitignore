@@ -1,0 +1,9 @@
+# build artifacts
+build-asan/
+build-clean/
+rabbitmq-c/
+*.o
+*.a
+poc_send_frame_body_oob
+harness_socket_unknown_stream
+/tmp/
